@@ -2,34 +2,34 @@
   "companies": [
     {
       "id": 1,
-      "levelsCount": 1300,
+      "levelsCount": 1325,
       "dynamicDifficult":true
     },
     {
       "id": 11,
-      "levelsCount": 94,
+      "levelsCount": 96,
       "dynamicDifficult":false
     },
     {
       "id": 12,
-      "levelsCount": 94,
+      "levelsCount": 96,
       "dynamicDifficult":false
     },
       {
       "id": 13,
-      "levelsCount": 94,
+      "levelsCount": 96,
       "dynamicDifficult":false
     },
     {
       "id": 14,
-      "levelsCount": 94,
+      "levelsCount": 96,
       "dynamicDifficult":false
     },
     {
       "id": 15,
-      "levelsCount": 94,
+      "levelsCount": 96,
       "dynamicDifficult":false
     }
   ],
-    "collectionsCount":74
+    "collectionsCount":76
 }
